@@ -1,0 +1,30 @@
+# 文件作用：
+# 用户管理接口测试数据。
+
+create_user_cases:
+  - case_name: 新增普通测试用户
+    json:
+      username: test_user_01
+      password: test123456
+      role: operator
+    expected_code: 0
+
+update_user_cases:
+  - case_name: 修改用户角色
+    json:
+      username: test_user_01
+      password: newpass123
+      role: auditor
+    expected_code: 0
+
+token_error_cases:
+  - case_name: 不传 token
+    headers: {}
+    expected_status: 401
+    expected_code: 401
+
+  - case_name: 传错误 token
+    headers:
+      Authorization: Bearer wrong-token
+    expected_status: 401
+    expected_code: 401

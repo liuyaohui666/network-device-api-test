@@ -1,0 +1,12 @@
+# 文件作用：
+# 权限管理接口测试数据。
+
+permission_cases:
+  - case_name: 查询管理员权限
+    user_id: 1
+    expected_code: 0
+    expected_permissions:
+      - user:add
+      - user:delete
+      - device:view
+      - log:view

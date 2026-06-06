@@ -1,0 +1,15 @@
+# 文件作用：
+# 保存数据库配置。
+# db_type 默认为 sqlite，方便本地快速演示；正式项目说明中保留 PostgreSQL 配置。
+
+default: sqlite
+
+sqlite:
+  db_path: ./network_device.db
+
+postgresql:
+  host: 127.0.0.1
+  port: 5432
+  database: network_device_test
+  user: postgres
+  password: postgres

@@ -1,0 +1,17 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 虚拟环境
+.venv/
+venv/
+
+# 本地运行生成文件
+network_device.db
+logs/*.log
+reports/allure-results/
+
+# 编辑器配置
+.idea/
+.vscode/

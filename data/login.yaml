@@ -1,0 +1,27 @@
+# 文件作用：
+# 登录接口测试数据。每一组数据会被 pytest 参数化读取并执行。
+
+login_cases:
+  - case_name: 登录成功
+    username: admin
+    password: admin123
+    expected_code: 0
+    expected_message: login success
+
+  - case_name: 错误密码
+    username: admin
+    password: wrong123
+    expected_code: 1001
+    expected_message: username or password error
+
+  - case_name: 空用户名
+    username: ""
+    password: admin123
+    expected_code: 1002
+    expected_message: username and password can not be empty
+
+  - case_name: 空密码
+    username: admin
+    password: ""
+    expected_code: 1002
+    expected_message: username and password can not be empty

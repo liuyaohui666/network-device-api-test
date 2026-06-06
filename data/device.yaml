@@ -1,0 +1,13 @@
+# 文件作用：
+# 设备管理接口测试数据。
+
+device_status_cases:
+  - case_name: 查询在线交换机状态
+    device_id: 1
+    expected_code: 0
+    expected_status_text: online
+
+  - case_name: 查询离线路由器状态
+    device_id: 2
+    expected_code: 0
+    expected_status_text: offline
